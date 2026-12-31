@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T21:04:19Z",
+  "generated_at": "2026-12-31T02:11:49Z",
   "algod": "https://testnet-api.algonode.cloud",
   "hub": 770130162,
   "genesis": "testnet-v1.0",
-  "last_round": 70731301,
+  "last_round": 70738093,
   "next_rain_id": 5,
   "rains": [
     {
